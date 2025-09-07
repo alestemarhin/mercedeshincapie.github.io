@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    @media screen {
+        max-width: 100%;
+    }
+    background-color: rgb(255, 255, 255);
+}
+img{
+    margin: auto;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+
+}
+h1{
+    color: rgb(73, 100, 91);
+    text-align: center;
+}
+p{
+    color: rgb(58, 77, 77);
+    font-size: medium;
+    font-family: 'Courier New', Courier, monospace;
+    text-align:center;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    max-width: 75%;
+}
+article{
+    display: block;
+    margin: auto;
+    justify-content: space-around;
+
+}
+nav{
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(11, 241, 192);
+    border-radius: 75%;
+    padding: 15px;
+}
+
+a{
+    display: flex;
+    margin: auto;
+    padding: 5px;
+    justify-content: space-around;
+    background-color: rgb(214, 82, 164);
+    border-radius: 25px;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+
+}
+div{
+    display: flex;
+    margin: auto;
+    justify-content: space-around;
+}
+footer{
+    background-color: rgb(214, 82, 164);
+}
